@@ -1,5 +1,27 @@
 # enterprise-knowledge-mcp
 
+## Live Demo (터미널 없이 브라우저 체험)
+
+**https://ax-workhub-tau.vercel.app/knowledge-mcp**
+
+`AX WorkHub`에 포함된 동일 합성 스냅샷(`synthetic-v2.0`, 36노드·48관계) 기반의 읽기 전용 미리보기다. 설치 없이 브라우저에서 검색·영향 범위 분석·누락/차단 탐지·근거 추적을 눌러 볼 수 있고, 사전 생성된 응답만 표시하므로 프로세스 실행·외부 LLM 호출·수정/삭제는 없다.
+
+### 핵심 화면 미리보기
+
+검색 (`search_knowledge`) — `로그인` 키워드로 Feature·Spec 연결 조회
+
+![검색 결과 미리보기](docs/images/knowledge-mcp-search.png)
+
+영향 범위 분석 (`analyze_impact`) — `SPEC-001`에서 연결된 노드 12개 조회
+
+![영향 범위 분석 미리보기](docs/images/knowledge-mcp-impact.png)
+
+누락·차단 탐지 (`find_coverage_gaps`) — 연결이 빠진 요구사항 3개와 차단 항목 3개
+
+![누락·차단 탐지 미리보기](docs/images/knowledge-mcp-gaps.png)
+
+---
+
 IT 프로젝트 관리·QA 지식을 조회하는 TypeScript MCP Server 포트폴리오 MVP다. 완전 합성 노드 36개·관계 48개를 사용하며 기획서·요구사항·이슈·TC를 연결한다. 외부 LLM·Jira·Confluence·DB 연결 및 수정/삭제 Tool은 없다.
 
 라이선스: [MIT](LICENSE).
