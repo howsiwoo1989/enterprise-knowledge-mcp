@@ -1,0 +1,61 @@
+{
+  "datasetVersion": "synthetic-v2.0",
+  "missingVerifiesRequirementIds": [
+    "REQ-008",
+    "REQ-012"
+  ],
+  "missingImplementsRequirementIds": [
+    "REQ-008",
+    "REQ-012"
+  ],
+  "retiredTestOnlyRequirementIds": [
+    "REQ-011"
+  ],
+  "missingActiveSpecRequirementIds": [
+    "REQ-012"
+  ],
+  "activeBlockerEdgeIds": [
+    "EDGE-037",
+    "EDGE-038",
+    "EDGE-040"
+  ],
+  "inactiveBlockerEdgeIds": [
+    "EDGE-039"
+  ],
+  "cycleEdgeIds": [
+    "EDGE-043",
+    "EDGE-044"
+  ],
+  "isolatedNodeIds": [
+    "REQ-012",
+    "TC-012"
+  ],
+  "impactChain": {
+    "nodeIds": [
+      "SPEC-001",
+      "REQ-001",
+      "ISS-001",
+      "TC-006"
+    ],
+    "edgeIds": [
+      "EDGE-004",
+      "EDGE-041",
+      "EDGE-042"
+    ]
+  },
+  "verificationChain": {
+    "nodeIds": [
+      "SPEC-001",
+      "REQ-001",
+      "TC-001"
+    ],
+    "edgeIds": [
+      "EDGE-004",
+      "EDGE-025"
+    ],
+    "directions": [
+      "forward",
+      "reverse"
+    ]
+  }
+}

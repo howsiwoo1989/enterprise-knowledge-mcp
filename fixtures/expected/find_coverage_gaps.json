@@ -1,0 +1,341 @@
+{
+  "fixtureVersion": "1.0",
+  "datasetVersion": "synthetic-v2.0",
+  "comparison": "deep-equal-json-objects-unordered-arrays-ordered",
+  "cases": [
+    {
+      "caseId": "coverage-global",
+      "tool": "find_coverage_gaps",
+      "input": {},
+      "expected": {
+        "ok": true,
+        "data": {
+          "scope": {
+            "featureId": null
+          },
+          "summary": {
+            "requirements": 12,
+            "withActiveSpec": 11,
+            "withActiveTest": 9,
+            "withImplementingIssue": 10,
+            "missingSpec": 1,
+            "missingTest": 3,
+            "missingImplementation": 2,
+            "requirementsWithGaps": 3
+          },
+          "gaps": [
+            {
+              "requirement": {
+                "id": "REQ-008",
+                "type": "Requirement",
+                "title": "권한 감사",
+                "description": "권한 변경의 합성 이벤트를 기록한다",
+                "status": "active",
+                "tags": [
+                  "access"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-008"
+                }
+              },
+              "reasons": [
+                "NO_ACTIVE_TEST",
+                "NO_IMPLEMENTING_ISSUE"
+              ],
+              "evidence": {
+                "checkedRules": [
+                  "SPEC_DEFINES_REQUIREMENT",
+                  "TEST_VERIFIES_REQUIREMENT",
+                  "ISSUE_IMPLEMENTS_REQUIREMENT"
+                ],
+                "linkedSpecIds": [
+                  "SPEC-002"
+                ],
+                "activeSpecIds": [
+                  "SPEC-002"
+                ],
+                "linkedTestCaseIds": [],
+                "activeTestCaseIds": [],
+                "linkedIssueIds": [],
+                "implementingIssueIds": []
+              }
+            },
+            {
+              "requirement": {
+                "id": "REQ-011",
+                "type": "Requirement",
+                "title": "알림 보관",
+                "description": "가상 보관 기간이 지나면 알림을 숨긴다",
+                "status": "active",
+                "tags": [
+                  "notice"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-011"
+                }
+              },
+              "reasons": [
+                "NO_ACTIVE_TEST"
+              ],
+              "evidence": {
+                "checkedRules": [
+                  "SPEC_DEFINES_REQUIREMENT",
+                  "TEST_VERIFIES_REQUIREMENT",
+                  "ISSUE_IMPLEMENTS_REQUIREMENT"
+                ],
+                "linkedSpecIds": [
+                  "SPEC-003"
+                ],
+                "activeSpecIds": [
+                  "SPEC-003"
+                ],
+                "linkedTestCaseIds": [
+                  "TC-011"
+                ],
+                "activeTestCaseIds": [],
+                "linkedIssueIds": [
+                  "ISS-006"
+                ],
+                "implementingIssueIds": [
+                  "ISS-006"
+                ]
+              }
+            },
+            {
+              "requirement": {
+                "id": "REQ-012",
+                "type": "Requirement",
+                "title": "분류 대기",
+                "description": "아직 기능과 연결되지 않은 합성 요구사항",
+                "status": "active",
+                "tags": [
+                  "orphan"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-012"
+                }
+              },
+              "reasons": [
+                "NO_ACTIVE_SPEC",
+                "NO_ACTIVE_TEST",
+                "NO_IMPLEMENTING_ISSUE"
+              ],
+              "evidence": {
+                "checkedRules": [
+                  "SPEC_DEFINES_REQUIREMENT",
+                  "TEST_VERIFIES_REQUIREMENT",
+                  "ISSUE_IMPLEMENTS_REQUIREMENT"
+                ],
+                "linkedSpecIds": [],
+                "activeSpecIds": [],
+                "linkedTestCaseIds": [],
+                "activeTestCaseIds": [],
+                "linkedIssueIds": [],
+                "implementingIssueIds": []
+              }
+            }
+          ],
+          "total": 3,
+          "nextOffset": null
+        },
+        "meta": {
+          "schemaVersion": "1.0",
+          "datasetVersion": "synthetic-v2.0",
+          "truncated": false,
+          "warnings": []
+        }
+      }
+    },
+    {
+      "caseId": "coverage-page",
+      "tool": "find_coverage_gaps",
+      "input": {
+        "limit": 1,
+        "offset": 1
+      },
+      "expected": {
+        "ok": true,
+        "data": {
+          "scope": {
+            "featureId": null
+          },
+          "summary": {
+            "requirements": 12,
+            "withActiveSpec": 11,
+            "withActiveTest": 9,
+            "withImplementingIssue": 10,
+            "missingSpec": 1,
+            "missingTest": 3,
+            "missingImplementation": 2,
+            "requirementsWithGaps": 3
+          },
+          "gaps": [
+            {
+              "requirement": {
+                "id": "REQ-011",
+                "type": "Requirement",
+                "title": "알림 보관",
+                "description": "가상 보관 기간이 지나면 알림을 숨긴다",
+                "status": "active",
+                "tags": [
+                  "notice"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-011"
+                }
+              },
+              "reasons": [
+                "NO_ACTIVE_TEST"
+              ],
+              "evidence": {
+                "checkedRules": [
+                  "SPEC_DEFINES_REQUIREMENT",
+                  "TEST_VERIFIES_REQUIREMENT",
+                  "ISSUE_IMPLEMENTS_REQUIREMENT"
+                ],
+                "linkedSpecIds": [
+                  "SPEC-003"
+                ],
+                "activeSpecIds": [
+                  "SPEC-003"
+                ],
+                "linkedTestCaseIds": [
+                  "TC-011"
+                ],
+                "activeTestCaseIds": [],
+                "linkedIssueIds": [
+                  "ISS-006"
+                ],
+                "implementingIssueIds": [
+                  "ISS-006"
+                ]
+              }
+            }
+          ],
+          "total": 3,
+          "nextOffset": 2
+        },
+        "meta": {
+          "schemaVersion": "1.0",
+          "datasetVersion": "synthetic-v2.0",
+          "truncated": false,
+          "warnings": []
+        }
+      }
+    },
+    {
+      "caseId": "coverage-feature",
+      "tool": "find_coverage_gaps",
+      "input": {
+        "featureId": "FEAT-002"
+      },
+      "expected": {
+        "ok": true,
+        "data": {
+          "scope": {
+            "featureId": "FEAT-002"
+          },
+          "summary": {
+            "requirements": 4,
+            "withActiveSpec": 4,
+            "withActiveTest": 3,
+            "withImplementingIssue": 3,
+            "missingSpec": 0,
+            "missingTest": 1,
+            "missingImplementation": 1,
+            "requirementsWithGaps": 1
+          },
+          "gaps": [
+            {
+              "requirement": {
+                "id": "REQ-008",
+                "type": "Requirement",
+                "title": "권한 감사",
+                "description": "권한 변경의 합성 이벤트를 기록한다",
+                "status": "active",
+                "tags": [
+                  "access"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-008"
+                }
+              },
+              "reasons": [
+                "NO_ACTIVE_TEST",
+                "NO_IMPLEMENTING_ISSUE"
+              ],
+              "evidence": {
+                "checkedRules": [
+                  "SPEC_DEFINES_REQUIREMENT",
+                  "TEST_VERIFIES_REQUIREMENT",
+                  "ISSUE_IMPLEMENTS_REQUIREMENT"
+                ],
+                "linkedSpecIds": [
+                  "SPEC-002"
+                ],
+                "activeSpecIds": [
+                  "SPEC-002"
+                ],
+                "linkedTestCaseIds": [],
+                "activeTestCaseIds": [],
+                "linkedIssueIds": [],
+                "implementingIssueIds": []
+              }
+            }
+          ],
+          "total": 1,
+          "nextOffset": null
+        },
+        "meta": {
+          "schemaVersion": "1.0",
+          "datasetVersion": "synthetic-v2.0",
+          "truncated": false,
+          "warnings": [
+            "FEATURE_SCOPE_EXCLUDES_ORPHANS"
+          ]
+        }
+      }
+    },
+    {
+      "caseId": "coverage-complete-feature",
+      "tool": "find_coverage_gaps",
+      "input": {
+        "featureId": "FEAT-001"
+      },
+      "expected": {
+        "ok": true,
+        "data": {
+          "scope": {
+            "featureId": "FEAT-001"
+          },
+          "summary": {
+            "requirements": 4,
+            "withActiveSpec": 4,
+            "withActiveTest": 4,
+            "withImplementingIssue": 4,
+            "missingSpec": 0,
+            "missingTest": 0,
+            "missingImplementation": 0,
+            "requirementsWithGaps": 0
+          },
+          "gaps": [],
+          "total": 0,
+          "nextOffset": null
+        },
+        "meta": {
+          "schemaVersion": "1.0",
+          "datasetVersion": "synthetic-v2.0",
+          "truncated": false,
+          "warnings": [
+            "FEATURE_SCOPE_EXCLUDES_ORPHANS"
+          ]
+        }
+      }
+    }
+  ]
+}

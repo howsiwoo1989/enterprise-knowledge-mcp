@@ -1,0 +1,226 @@
+{
+  "fixtureVersion": "1.0",
+  "datasetVersion": "synthetic-v2.0",
+  "comparison": "deep-equal-json-objects-unordered-arrays-ordered",
+  "cases": [
+    {
+      "caseId": "search-lock-page-1",
+      "tool": "search_knowledge",
+      "input": {
+        "query": "잠금",
+        "types": [
+          "Requirement"
+        ],
+        "limit": 1
+      },
+      "expected": {
+        "ok": true,
+        "data": {
+          "items": [
+            {
+              "node": {
+                "id": "REQ-001",
+                "type": "Requirement",
+                "title": "잠금 임계값",
+                "description": "연속 인증 실패 5회에 계정을 잠근다",
+                "status": "active",
+                "tags": [
+                  "auth",
+                  "lock"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-001"
+                }
+              },
+              "matchedFields": [
+                "title"
+              ]
+            }
+          ],
+          "total": 2,
+          "nextOffset": 1
+        },
+        "meta": {
+          "schemaVersion": "1.0",
+          "datasetVersion": "synthetic-v2.0",
+          "truncated": false,
+          "warnings": []
+        }
+      }
+    },
+    {
+      "caseId": "search-lock-page-2",
+      "tool": "search_knowledge",
+      "input": {
+        "query": "잠금",
+        "types": [
+          "Requirement"
+        ],
+        "limit": 1,
+        "offset": 1
+      },
+      "expected": {
+        "ok": true,
+        "data": {
+          "items": [
+            {
+              "node": {
+                "id": "REQ-002",
+                "type": "Requirement",
+                "title": "잠금 해제",
+                "description": "가상 대기 시간이 지나면 잠금을 해제한다",
+                "status": "active",
+                "tags": [
+                  "auth"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-002"
+                }
+              },
+              "matchedFields": [
+                "title",
+                "description"
+              ]
+            }
+          ],
+          "total": 2,
+          "nextOffset": null
+        },
+        "meta": {
+          "schemaVersion": "1.0",
+          "datasetVersion": "synthetic-v2.0",
+          "truncated": false,
+          "warnings": []
+        }
+      }
+    },
+    {
+      "caseId": "search-normalized-tag",
+      "tool": "search_knowledge",
+      "input": {
+        "query": " ＡＵＴＨ ",
+        "types": [
+          "Requirement"
+        ],
+        "statuses": [
+          "active"
+        ]
+      },
+      "expected": {
+        "ok": true,
+        "data": {
+          "items": [
+            {
+              "node": {
+                "id": "REQ-001",
+                "type": "Requirement",
+                "title": "잠금 임계값",
+                "description": "연속 인증 실패 5회에 계정을 잠근다",
+                "status": "active",
+                "tags": [
+                  "auth",
+                  "lock"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-001"
+                }
+              },
+              "matchedFields": [
+                "tags"
+              ]
+            },
+            {
+              "node": {
+                "id": "REQ-002",
+                "type": "Requirement",
+                "title": "잠금 해제",
+                "description": "가상 대기 시간이 지나면 잠금을 해제한다",
+                "status": "active",
+                "tags": [
+                  "auth"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-002"
+                }
+              },
+              "matchedFields": [
+                "tags"
+              ]
+            },
+            {
+              "node": {
+                "id": "REQ-003",
+                "type": "Requirement",
+                "title": "세션 만료",
+                "description": "가상 유휴 시간이 지나면 세션을 만료한다",
+                "status": "active",
+                "tags": [
+                  "auth"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-003"
+                }
+              },
+              "matchedFields": [
+                "tags"
+              ]
+            },
+            {
+              "node": {
+                "id": "REQ-004",
+                "type": "Requirement",
+                "title": "세션 종료",
+                "description": "종료 요청 시 가상 세션을 폐기한다",
+                "status": "active",
+                "tags": [
+                  "auth"
+                ],
+                "source": {
+                  "provider": "mock",
+                  "externalId": "REQ-004"
+                }
+              },
+              "matchedFields": [
+                "tags"
+              ]
+            }
+          ],
+          "total": 4,
+          "nextOffset": null
+        },
+        "meta": {
+          "schemaVersion": "1.0",
+          "datasetVersion": "synthetic-v2.0",
+          "truncated": false,
+          "warnings": []
+        }
+      }
+    },
+    {
+      "caseId": "search-empty",
+      "tool": "search_knowledge",
+      "input": {
+        "query": "존재하지않는합성문구"
+      },
+      "expected": {
+        "ok": true,
+        "data": {
+          "items": [],
+          "total": 0,
+          "nextOffset": null
+        },
+        "meta": {
+          "schemaVersion": "1.0",
+          "datasetVersion": "synthetic-v2.0",
+          "truncated": false,
+          "warnings": []
+        }
+      }
+    }
+  ]
+}
