@@ -1,5 +1,7 @@
 # enterprise-knowledge-mcp
 
+문서 바로가기: [PRD](docs/PRD.md) · [Ontology](docs/ONTOLOGY.md) · [MCP Tools](docs/MCP_TOOLS.md) · [Decisions](docs/DECISIONS.md) · [Demo Guide](docs/DEMO.md) · [Structure](docs/PROJECT_STRUCTURE.md) · [Public Review](docs/PUBLIC_REVIEW.md)
+
 ## Live Demo (터미널 없이 브라우저 체험)
 
 **https://ax-workhub-tau.vercel.app/knowledge-mcp**
@@ -22,7 +24,7 @@
 
 ---
 
-IT 프로젝트 관리·QA 지식을 조회하는 TypeScript MCP Server 포트폴리오 MVP다. 완전 합성 노드 36개·관계 48개를 사용하며 기획서·요구사항·이슈·TC를 연결한다. 외부 LLM·Jira·Confluence·DB 연결 및 수정/삭제 Tool은 없다.
+IT 프로젝트 관리·QA 지식을 조회하는 TypeScript MCP Server 기술 PoC다. 완전 합성 노드 36개·관계 48개를 사용하며 기획서·요구사항·이슈·TC를 연결한다. 외부 LLM·Jira·Confluence·DB 연결 및 수정/삭제 Tool은 없다.
 
 라이선스: [MIT](LICENSE).
 
