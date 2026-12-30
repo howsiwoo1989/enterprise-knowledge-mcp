@@ -96,6 +96,22 @@ npm run check
 
 읽기 전용 annotation 외에도 실제 코드 경로에서 파일 읽기만 수행하고 스냅샷을 freeze한다. 공식 SDK의 저수준 Server API를 사용해 Zod 검증 실패도 동일한 structuredContent/isError 계약으로 반환한다. Tool 목록에 입출력 JSON Schema를 공개하고 서버가 응답도 검증한다. SDK API 참조: [공식 TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk/tree/v1.x).
 
+## 설계 결정 (ADR)
+
+핵심 설계 결정의 배경·대안·한계는 [DECISIONS](docs/DECISIONS.md)에, 향후 읽기 전용 어댑터의 설계 기준은 [ADAPTER_DESIGN](docs/ADAPTER_DESIGN.md)에 정리되어 있습니다.
+
+| 항목 | 핵심 결정 |
+| --- | --- |
+| [외부 LLM 없는 결정론적 탐색](docs/DECISIONS.md) | 임베딩·의미 검색 대신 명시적 관계·리터럴 검색·너비 우선 탐색·고정 정렬로 같은 입력에 같은 ID·배열 순서·최단 경로를 반환 |
+| [KnowledgeStore로 공급자 분리](docs/DECISIONS.md) | 서비스는 공급자 형식을 모르고 `getSnapshot()`의 불변 스냅샷 하나를 받아 읽기 일관성을 유지. 테스트에는 메모리 공급자를 주입 |
+| [순환·크기 제한과 네트워크 차단 경계](docs/DECISIONS.md) | 탐색 깊이 1~6·최대 100노드, 로딩 16MiB·1,000노드·5,000관계, Tool 결과 1MiB 상한을 적용하고 쓰기 Tool·입력 URL/경로/자격증명을 거부 |
+| [TC 초안 대신 원문 근거 인용](docs/DECISIONS.md) | 테스트 초안을 생성하지 않고 요구사항·원문 description·출처 ID를 구조화해 인용하며, 링크 부재와 조회 범위 한계를 구분 |
+| [읽기 전용 Jira/Confluence 어댑터 설계](docs/ADAPTER_DESIGN.md) | **미구현 설계 문서**. 허용 목록·호출자별 ACL·프롬프트 인젝션 방어·비식별화 Fail-Closed를 향후 구현 요구사항으로 정의 |
+
+### 한계 및 미검증 범위
+
+정확도 수치는 합성 fixture(36노드·48관계)에 한정되며 실제 프로젝트 정확도·처리 속도는 측정하지 않았습니다. 실제 Jira/Confluence 연동과 호출자별 인증·인가·비식별화는 미구현 설계 범위이고, 공개 원격 서버용 인증 경계는 제공하지 않습니다. 자세한 범위는 [ADAPTER_DESIGN](docs/ADAPTER_DESIGN.md)과 [PUBLIC_REVIEW](docs/PUBLIC_REVIEW.md)를 따릅니다.
+
 ## 리뷰어용 시연
 
 ```powershell
